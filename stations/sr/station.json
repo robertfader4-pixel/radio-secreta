@@ -54,7 +54,7 @@
   "minDuration": 90,
   "intlAllDay": false,
   "fixed": [],
-  "_note": "За сада 8 песама на српском (Дивљи час) и инструментали. Нове песме на српском: worldLang \"sr\" у catalog/music.json, па node tools/build-schedule.mjs sr."
+  "_note": "Песме на српском: worldLang \"sr\" у catalog/music.json (аудио у audio/sr/), па node tools/build-schedule.mjs sr."
  },
  "podcasts": {
   "langs": [
@@ -67,8 +67,8 @@
   "_note": "Лекције и приче на српском (catalog/podcasts.json, lang sr) ући ће саме у делове дана где podcasts > 0."
  },
  "rules": {
-  "songSeparationMin": 70,
-  "maxPerDay": 6,
+  "songSeparationMin": 90,
+  "maxPerDay": 4,
   "varietyPower": 2,
   "maxSameWorldInRow": 99,
   "songsBetweenPodcasts": [
@@ -77,7 +77,7 @@
   ],
   "gapSec": 3,
   "trackMaxPerDay": {},
-  "_note": "Песама на српском има мало (8): свака до 6 пута дневно, бар 70 минута размака — понављање помаже учењу. Остало су инструментали. Кад буде 30+ песама: maxPerDay 3, songSeparationMin 90."
+  "_note": "27 песама на српском: свака до 4 пута дневно, бар 90 минута размака. Остало су инструментали."
  },
  "dayparts": [
   {
@@ -86,7 +86,7 @@
    "name": "Ноћни талас",
    "desc": "Ноћ: тиха музика под звездама и понека песма на српском.",
    "moods": "MLA",
-   "pattern": "IIIS",
+   "pattern": "IIS",
    "instrumental": 0.75,
    "podcasts": 0
   },
@@ -96,7 +96,7 @@
    "name": "Добро јутро",
    "desc": "Јутро са Наташом: веселе песме на српском за буђење.",
    "moods": "EFL",
-   "pattern": "SII",
+   "pattern": "SI",
    "instrumental": 0.6,
    "podcasts": 1
   },
@@ -106,7 +106,7 @@
    "name": "Пре подне",
    "desc": "Песме на српском и музика за рад и учење.",
    "moods": "FEA",
-   "pattern": "SII",
+   "pattern": "SI",
    "instrumental": 0.6,
    "podcasts": 1
   },
@@ -116,7 +116,7 @@
    "name": "Поподне",
    "desc": "Енергична музика и песме које се лако певају.",
    "moods": "FAE",
-   "pattern": "SII",
+   "pattern": "SI",
    "instrumental": 0.6,
    "podcasts": 1
   },
@@ -126,7 +126,7 @@
    "name": "Вече",
    "desc": "Вече: најромантичније песме на српском.",
    "moods": "AL",
-   "pattern": "SI",
+   "pattern": "SSI",
    "instrumental": 0.5,
    "podcasts": 1
   },
@@ -136,7 +136,7 @@
    "name": "Касно вече",
    "desc": "Касно вече: нежне песме и мистериозни инструментали.",
    "moods": "ALM",
-   "pattern": "SII",
+   "pattern": "SI",
    "instrumental": 0.6,
    "podcasts": 0
   }
