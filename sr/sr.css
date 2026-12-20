@@ -1,0 +1,47 @@
+/* Тајни талас — Наташа: платно, српски вез (црвена и плава), топло злато */
+:root{--bg:#f6efe3;--card:#fffaf1;--ink:#2b2320;--muted:#7a6a60;--accent:#b3263a;--accent2:#24477a;--line:#e6d8c3;--gold:#c79a3b}
+body.tajni{background:
+  radial-gradient(900px 500px at 85% -10%,rgba(199,154,59,.18),transparent 60%),
+  radial-gradient(700px 500px at -10% 30%,rgba(36,71,122,.08),transparent 60%),var(--bg);
+  color:var(--ink);font-family:"Nunito Sans",system-ui,sans-serif}
+.vez{height:14px;background:
+  repeating-linear-gradient(45deg,var(--accent) 0 6px,transparent 6px 12px),
+  repeating-linear-gradient(-45deg,var(--accent2) 0 6px,transparent 6px 12px);
+  opacity:.85;-webkit-mask:linear-gradient(#000,#000);border-bottom:2px solid var(--gold)}
+.wrap{max-width:980px}
+header{text-align:center;margin:10px 0 18px}
+.logo{justify-content:center;position:relative}
+.logo h1{font-family:Lora,serif;font-size:40px;color:var(--accent);letter-spacing:1px}
+.dot{background:var(--accent2);box-shadow:0 0 0 4px rgba(36,71,122,.2)}
+header p{font-family:Lora,serif;font-size:17px}
+.lang{position:absolute;right:0;top:50%;transform:translateY(-50%);border:1.5px solid var(--accent2);background:var(--card);color:var(--accent2);
+  border-radius:999px;padding:6px 14px;font:700 14px "Nunito Sans",sans-serif;cursor:pointer}
+.lang:hover{background:var(--accent2);color:#fff}
+section{background:var(--card);border-color:var(--line);box-shadow:0 6px 24px rgba(80,50,20,.07)}
+h2{font-family:Lora,serif;color:var(--accent2)}
+h3{color:var(--accent)}
+.hero{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:22px;align-items:center}
+.natasha{margin:0;position:relative}
+.natasha img{width:100%;height:auto;display:block;border-radius:200px 200px 18px 18px;background:#fbf6ee;border:3px solid var(--gold);
+  box-shadow:0 10px 30px rgba(80,50,20,.18)}
+.now{background:#f7eedf}
+.kind{color:var(--accent)}
+.title{font-family:Lora,serif}
+.play{background:var(--accent)}
+body.on .pulse{background:var(--accent)}
+#bar{background:linear-gradient(90deg,var(--accent),var(--gold),var(--accent2))}
+.cols{display:grid;grid-template-columns:1fr 1.3fr;gap:14px;align-items:start}
+.cols section{margin:14px 0}
+.next li.pod,.prog-list li.pod,.prog-list .ic{color:var(--accent2)}
+.grid tr.cur td{background:rgba(179,38,58,.08)}
+.prog-list{background:#f7eedf}
+.prog-list li.cur{color:var(--accent)}
+.banner{display:block;width:100%;height:auto;border-radius:18px;margin-top:18px;border:3px solid var(--gold)}
+a{color:var(--accent2)}
+@media (max-width:760px){
+  .hero,.cols{grid-template-columns:1fr}
+  .natasha{max-width:260px;margin:0 auto}
+  .logo h1{font-size:28px}
+  .logo{flex-wrap:wrap}
+  .lang{position:static;transform:none;margin-left:8px}
+}

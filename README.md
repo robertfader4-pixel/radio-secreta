@@ -1,0 +1,19 @@
+# Тајни талас
+
+Radio privada de Luis para aprender idiomas escuchando. Primera estación: **serbio** (`sr/`). Después: checo (`cs/`), con el mismo esquema.
+
+- `sr/index.html` + `sr/sr.css` — página de la estación (conduce Natasha, de «La hora salvaje»). Botón para alternar la interfaz entre serbio y español.
+- `stations/sr/station.json` — nombre, grilla, reglas (textos en serbio).
+- `stations/sr/i18n.json` — textos de la interfaz, programas y títulos en español.
+- `stations/sr/translations.json` — títulos de los temas en serbio.
+- `catalog/music.json` — canciones en serbio (`worldLang: "sr"`) + instrumentales de Luis (`worldLang: "instr"`). El audio no se copia: `src` apunta a los sitios de música de Luis.
+- `catalog/podcasts.json` — lecciones y cuentos (`lang: "sr"`), con explicación en español.
+- `node tools/build-schedule.mjs sr` — regenera `stations/sr/schedule.json` y `schedule.md` (no editarlos a mano).
+
+Secreta: no está enlazada desde ninguna otra radio, `noindex` y `robots.txt` cerrado. Sin contador de oyentes.
+
+## Sumar el checo
+
+1. Copiar `stations/sr/` a `stations/cs/` y `sr/` a `cs/` (cambiar `data-station`, nombre, `lang: "cs"`, textos en checo).
+2. Canciones checas con `worldLang: "cs"`; en `stations/cs/station.json` → `music.worldLangs: ["cs", "instr"]`, `podcasts.langs: ["cs"]`.
+3. `node tools/build-schedule.mjs cs` y agregar el enlace en `index.html` de la raíz.

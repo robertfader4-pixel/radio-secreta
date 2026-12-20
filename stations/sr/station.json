@@ -1,0 +1,146 @@
+{
+ "id": "tajni-talas",
+ "lang": "sr",
+ "timezone": "Europe/Moscow",
+ "seed": 381,
+ "name": "Тајни талас",
+ "tagline": "Тајна радио станција: песме на српском и музика Луиса Фадера, дан и ноћ. Води Наташа.",
+ "strings": {
+  "listen": "Слушај",
+  "pause": "Пауза",
+  "live": "Уживо",
+  "now": "Сада свира",
+  "next": "Следи",
+  "today": "Програм за данас",
+  "podcast": "Лекција",
+  "song": "Песма",
+  "instrumental": "Инструментал",
+  "loading": "Тражимо талас…",
+  "error": "Нумера се није учитала, идемо даље…",
+  "volume": "Јачина звука",
+  "timeNote": "Московско време",
+  "weekdays": [
+   "Недеља",
+   "Понедељак",
+   "Уторак",
+   "Среда",
+   "Четвртак",
+   "Петак",
+   "Субота"
+  ],
+  "from": "из",
+  "rerun": "реприза",
+  "spot": "Џингл",
+  "tapToPlay": "Додирни ▶ да слушаш",
+  "programHint": "Додирни емисију да видиш шта ће свирати",
+  "surprise": "★ Изненађење",
+  "switchTo": {
+   "sr": "Српски",
+   "es": "Español"
+  }
+ },
+ "music": {
+  "worldLangs": [
+   "sr",
+   "instr"
+  ],
+  "homeLangs": [
+   "sr",
+   "instr"
+  ],
+  "instrumentalsFromAllWorlds": false,
+  "excludeWorlds": [],
+  "excludeTracks": [],
+  "minDuration": 90,
+  "intlAllDay": false,
+  "fixed": [],
+  "_note": "За сада 8 песама на српском (Дивљи час) и инструментали. Нове песме на српском: worldLang \"sr\" у catalog/music.json, па node tools/build-schedule.mjs sr."
+ },
+ "podcasts": {
+  "langs": [
+   "sr"
+  ],
+  "bigEpisodeMin": 600,
+  "exclude": [],
+  "repeatShort": true,
+  "fixed": [],
+  "_note": "Лекције и приче на српском (catalog/podcasts.json, lang sr) ући ће саме у делове дана где podcasts > 0."
+ },
+ "rules": {
+  "songSeparationMin": 70,
+  "maxPerDay": 6,
+  "varietyPower": 2,
+  "maxSameWorldInRow": 99,
+  "songsBetweenPodcasts": [
+   3,
+   5
+  ],
+  "gapSec": 3,
+  "trackMaxPerDay": {},
+  "_note": "Песама на српском има мало (8): свака до 6 пута дневно, бар 70 минута размака — понављање помаже учењу. Остало су инструментали. Кад буде 30+ песама: maxPerDay 3, songSeparationMin 90."
+ },
+ "dayparts": [
+  {
+   "from": "00:00",
+   "to": "05:00",
+   "name": "Ноћни талас",
+   "desc": "Ноћ: тиха музика под звездама и понека песма на српском.",
+   "moods": "MLA",
+   "pattern": "IIIS",
+   "instrumental": 0.75,
+   "podcasts": 0
+  },
+  {
+   "from": "05:00",
+   "to": "09:00",
+   "name": "Добро јутро",
+   "desc": "Јутро са Наташом: веселе песме на српском за буђење.",
+   "moods": "EFL",
+   "pattern": "SII",
+   "instrumental": 0.6,
+   "podcasts": 1
+  },
+  {
+   "from": "09:00",
+   "to": "13:00",
+   "name": "Пре подне",
+   "desc": "Песме на српском и музика за рад и учење.",
+   "moods": "FEA",
+   "pattern": "SII",
+   "instrumental": 0.6,
+   "podcasts": 1
+  },
+  {
+   "from": "13:00",
+   "to": "18:00",
+   "name": "Поподне",
+   "desc": "Енергична музика и песме које се лако певају.",
+   "moods": "FAE",
+   "pattern": "SII",
+   "instrumental": 0.6,
+   "podcasts": 1
+  },
+  {
+   "from": "18:00",
+   "to": "21:00",
+   "name": "Вече",
+   "desc": "Вече: најромантичније песме на српском.",
+   "moods": "AL",
+   "pattern": "SI",
+   "instrumental": 0.5,
+   "podcasts": 1
+  },
+  {
+   "from": "21:00",
+   "to": "24:00",
+   "name": "Касно вече",
+   "desc": "Касно вече: нежне песме и мистериозни инструментали.",
+   "moods": "ALM",
+   "pattern": "SII",
+   "instrumental": 0.6,
+   "podcasts": 0
+  }
+ ],
+ "specials": [],
+ "featured": []
+}
