@@ -17,3 +17,7 @@ Secreta: no está enlazada desde ninguna otra radio, `noindex` y `robots.txt` ce
 1. Copiar `stations/sr/` a `stations/cs/` y `sr/` a `cs/` (cambiar `data-station`, nombre, `lang: "cs"`, textos en checo).
 2. Canciones checas con `worldLang: "cs"`; en `stations/cs/station.json` → `music.worldLangs: ["cs", "instr"]`, `podcasts.langs: ["cs"]`.
 3. `node tools/build-schedule.mjs cs` y agregar el enlace en `index.html` de la raíz.
+
+## Estilos
+
+`sr/teme.js` + `sr/teme.css`: selector con 5 estilos serbios (Вез, Манастир, Кафана, Пиротски ћилим, Нови Београд). El elegido queda guardado en el navegador (`tt-tema`).
