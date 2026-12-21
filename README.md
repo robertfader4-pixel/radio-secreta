@@ -8,6 +8,7 @@ Radio privada de Luis para aprender idiomas escuchando. Primera estación: **ser
 - `stations/sr/translations.json` — títulos de los temas en serbio.
 - `catalog/music.json` — canciones en serbio (`worldLang: "sr"`) + instrumentales de Luis (`worldLang: "instr"`). El audio no se copia: `src` apunta a los sitios de música de Luis.
 - `catalog/podcasts.json` — lecciones y cuentos (`lang: "sr"`), con explicación en español.
+- `audio/spots/` — spots. El de Natasha suena cada 10 minutos, entre tema y tema (`spots` en `stations/sr/station.json`).
 - `node tools/build-schedule.mjs sr` — regenera `stations/sr/schedule.json` y `schedule.md` (no editarlos a mano).
 
 Secreta: no está enlazada desde ninguna otra radio, `noindex` y `robots.txt` cerrado. Sin contador de oyentes.
