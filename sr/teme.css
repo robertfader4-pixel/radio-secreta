@@ -1,0 +1,152 @@
+/* Тајни талас — пет српских стилова. Основни (Вез) је у sr.css; овде су остала четири и бирач.
+   body[data-tema]: vez · manastir · kafana · cilim · beton */
+
+/* ── бирач ─────────────────────────────────────────── */
+.teme{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 4px;padding:0;list-style:none}
+.teme button{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:999px;padding:5px 14px 5px 5px;font:600 14px/1.1 inherit;font-family:inherit;cursor:pointer;text-align:left;transition:transform .15s}
+.teme button:hover{transform:translateY(-1px)}
+.teme button small{display:block;font-weight:400;font-size:11px;color:var(--muted)}
+.teme button[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.teme .sw{width:26px;height:26px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.15)}
+.sw-vez{background:repeating-linear-gradient(45deg,#b3263a 0 4px,#f6efe3 4px 8px,#24477a 8px 12px,#f6efe3 12px 16px)}
+.sw-manastir{background:radial-gradient(circle at 50% 40%,#e8c36a 0 5px,#7a1f2b 6px 9px,#141a33 10px)}
+.sw-kafana{background:conic-gradient(#c8102e 0 25%,#fff 0 50%,#c8102e 0 75%,#fff 0);background-size:10px 10px}
+.sw-cilim{background:conic-gradient(from 45deg,#b5121b 0 25%,#1a1412 0 50%,#e0a526 0 75%,#1a1412 0);background-size:13px 13px}
+.sw-beton{background:linear-gradient(135deg,#a9a9a4 0 60%,#ffd400 60% 72%,#1a1a1a 72%)}
+.teme-fade body,body.teme-fade{transition:background-color .4s,color .4s}
+
+/* ── 2. Манастир: фреске, злато, Студеница и Пећ ───── */
+body[data-tema=manastir]{--bg:#141a33;--card:#1d2445;--ink:#f3e9d2;--muted:#b9ad93;--accent:#e2b65a;--accent2:#c0414f;--line:#3a3f68;--gold:#e2b65a;
+  background:
+    radial-gradient(800px 420px at 50% -8%,rgba(226,182,90,.28),transparent 65%),
+    radial-gradient(circle at 12px 12px,rgba(226,182,90,.16) 1.5px,transparent 2px) 0 0/24px 24px,
+    #141a33;
+  font-family:"Old Standard TT",Georgia,serif}
+body[data-tema=manastir] .vez{height:18px;background:
+  linear-gradient(90deg,transparent 0 46%,#e2b65a 46% 54%,transparent 54%) 0 0/28px 100%,
+  linear-gradient(#7a1f2b,#7a1f2b);border-bottom:3px double #e2b65a}
+body[data-tema=manastir] .logo h1,body[data-tema=manastir] h2,body[data-tema=manastir] .title,body[data-tema=manastir] header p{font-family:Prata,"Old Standard TT",serif}
+body[data-tema=manastir] .logo h1{color:#e2b65a;font-size:46px;letter-spacing:3px;text-shadow:0 2px 0 #7a1f2b}
+body[data-tema=manastir] h2{color:#e2b65a}
+body[data-tema=manastir] h3{color:#e2b65a;font-family:Prata,serif;letter-spacing:3px}
+body[data-tema=manastir] section{border:1px solid #e2b65a;outline:1px solid rgba(226,182,90,.35);outline-offset:4px;border-radius:120px 120px 10px 10px;
+  padding-top:34px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+body[data-tema=manastir] .cols section{border-radius:60px 60px 8px 8px}
+body[data-tema=manastir] .now{background:rgba(0,0,0,.22);border:1px solid rgba(226,182,90,.3)}
+body[data-tema=manastir] .natasha img{border-radius:50% 50% 8px 8px / 36% 36% 8px 8px;border:4px solid #e2b65a;background:#1d2445;
+  box-shadow:0 0 0 8px #7a1f2b,0 0 0 10px #e2b65a,0 22px 50px rgba(0,0,0,.55)}
+body[data-tema=manastir] .play{background:linear-gradient(#e9c470,#b98a30);color:#2a1a0c;letter-spacing:1px}
+body[data-tema=manastir] #bar{background:linear-gradient(90deg,#7a1f2b,#e2b65a,#7a1f2b)}
+body[data-tema=manastir] .banner{border:4px solid #e2b65a;border-radius:200px 200px 10px 10px;filter:sepia(.25) saturate(.9)}
+body[data-tema=manastir] .lang{border-color:#e2b65a;color:#e2b65a;background:transparent}
+body[data-tema=manastir] .lang:hover{background:#e2b65a;color:#141a33}
+body[data-tema=manastir] .prog-list{background:rgba(0,0,0,.25)}
+body[data-tema=manastir] .grid tr.cur td{background:rgba(226,182,90,.12)}
+body[data-tema=manastir] .dot{background:#c0414f;box-shadow:0 0 0 4px rgba(226,182,90,.35)}
+
+/* ── 3. Кафана: дрво, карирани столњак, неон ───────── */
+body[data-tema=kafana]{--bg:#2a1810;--card:#3a2216;--ink:#f6e6cf;--muted:#c9a98a;--accent:#ff3b5c;--accent2:#ffd36b;--line:#5a3826;--gold:#ffd36b;
+  background:
+    repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 2px,transparent 2px 64px),
+    repeating-linear-gradient(90deg,#2a1810 0 30px,#301c12 30px 64px);
+  font-family:Oswald,"Arial Narrow",sans-serif;letter-spacing:.3px}
+body[data-tema=kafana] .vez{height:30px;border:0;opacity:1;background:
+  conic-gradient(#c8102e 0 25%,#fff 0 50%,#c8102e 0 75%,#fff 0) 0 0/30px 30px}
+body[data-tema=kafana] .logo h1{font-family:"Marck Script",cursive;font-size:54px;color:#ffd9e0;letter-spacing:0;
+  text-shadow:0 0 4px #fff,0 0 12px #ff3b5c,0 0 26px #ff3b5c,0 0 44px #ff3b5c}
+body[data-tema=kafana] header p{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:2px;font-size:14px;color:#ffd36b}
+body[data-tema=kafana] h2{font-family:"Marck Script",cursive;font-size:34px;color:#ffd36b;text-shadow:0 0 10px rgba(255,211,107,.6)}
+body[data-tema=kafana] .title{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:1px}
+body[data-tema=kafana] h3{color:#ffd36b;letter-spacing:3px}
+body[data-tema=kafana] section{background:#fdf6e9;color:#3a2216;border:0;border-radius:4px;transform:rotate(-.4deg);
+  box-shadow:0 0 0 10px #fdf6e9,0 0 0 12px #c8102e,0 22px 40px rgba(0,0,0,.6);--muted:#8a6a4f;--line:#e6d2b5;--ink:#3a2216}
+body[data-tema=kafana] .cols{gap:30px}
+body[data-tema=kafana] .cols section{transform:rotate(.5deg);margin:26px 0}
+body[data-tema=kafana] section h2,body[data-tema=kafana] section h3{color:#c8102e;text-shadow:none}
+body[data-tema=kafana] .now{background:#f3e6cf}
+body[data-tema=kafana] .natasha img{border-radius:6px;border:10px solid #fdf6e9;transform:rotate(2deg);box-shadow:0 22px 40px rgba(0,0,0,.6)}
+body[data-tema=kafana] .play{background:#c8102e;text-transform:uppercase;letter-spacing:2px;font-family:Oswald,sans-serif}
+body[data-tema=kafana] #bar{background:linear-gradient(90deg,#c8102e,#ffd36b)}
+body[data-tema=kafana] .banner{border:10px solid #fdf6e9;border-radius:4px;transform:rotate(-1deg);filter:sepia(.35) contrast(1.05)}
+body[data-tema=kafana] .lang{background:transparent;border-color:#ffd36b;color:#ffd36b;font-family:Oswald,sans-serif}
+body[data-tema=kafana] .lang:hover{background:#ffd36b;color:#2a1810}
+body[data-tema=kafana] .prog-list{background:#f3e6cf}
+body[data-tema=kafana] .grid tr.cur td{background:rgba(200,16,46,.1)}
+body[data-tema=kafana] .dot{background:#ff3b5c;box-shadow:0 0 12px #ff3b5c}
+body[data-tema=kafana] .teme button{background:#3a2216;border-color:#5a3826;color:#f6e6cf}
+
+/* ── 4. Пиротски ћилим: геометрија, црвена, црна, окер ─ */
+body[data-tema=cilim]{--bg:#b5121b;--card:#fbf3e4;--ink:#1a1412;--muted:#6b5446;--accent:#b5121b;--accent2:#1d4e5f;--line:#e4cfae;--gold:#e0a526;
+  --kilim:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 12 12' shape-rendering='crispEdges'%3E%3Crect width='12' height='12' fill='%23b5121b'/%3E%3Cpath d='M6 1h0v1H5v1H4v1H3v1H2v2h1v1h1v1h1v1h2V10h1V9h1V8h1V7h1V5H10V4H9V3H8V2H7V1z' fill='%231a1412'/%3E%3Cpath d='M5 4h2v1h1v2H7v1H5V7H4V5h1z' fill='%23e0a526'/%3E%3Crect x='5.5' y='5.5' width='1' height='1' fill='%23fbf3e4'/%3E%3Cpath d='M0 0h1v1H0zM11 0h1v1h-1zM0 11h1v1H0zM11 11h1v1h-1z' fill='%23e0a526'/%3E%3C/svg%3E");
+  background:var(--kilim) 0 0/48px 48px,#b5121b;font-family:Rubik,"Nunito Sans",sans-serif}
+body[data-tema=cilim] .vez{height:24px;background:
+  linear-gradient(135deg,#1a1412 25%,transparent 25%) -12px 0/24px 24px,
+  linear-gradient(225deg,#1a1412 25%,transparent 25%) -12px 0/24px 24px,
+  linear-gradient(315deg,#e0a526 25%,transparent 25%) 0 0/24px 24px,
+  linear-gradient(45deg,#e0a526 25%,transparent 25%) 0 0/24px 24px,#b5121b;border-bottom:4px solid #1a1412;opacity:1}
+body[data-tema=cilim] header{background:#1a1412;color:#fbf3e4;padding:18px 16px;border:4px solid #e0a526;box-shadow:0 0 0 6px #1a1412}
+body[data-tema=cilim] .logo h1{font-family:Rubik,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:6px;color:#e0a526;font-size:40px}
+body[data-tema=cilim] header p{color:#fbf3e4;font-family:Rubik,sans-serif}
+body[data-tema=cilim] h2,body[data-tema=cilim] .title{font-family:Rubik,sans-serif;font-weight:800}
+body[data-tema=cilim] h2{color:#b5121b;text-transform:uppercase;letter-spacing:1px}
+body[data-tema=cilim] h3{color:#1a1412;font-weight:900;letter-spacing:3px}
+body[data-tema=cilim] section{border-radius:0;border:4px solid #1a1412;box-shadow:8px 8px 0 #e0a526,8px 8px 0 4px #1a1412;
+  clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px)}
+body[data-tema=cilim] .now{background:#f4e6cc;border-radius:0;border-left:8px solid #b5121b}
+body[data-tema=cilim] .natasha img{border-radius:0;border:6px solid #1a1412;outline:6px solid #e0a526;background:#fbf3e4;
+  clip-path:polygon(50% 0,100% 18%,100% 82%,50% 100%,0 82%,0 18%)}
+body[data-tema=cilim] .play{border-radius:0;background:#1a1412;color:#e0a526;text-transform:uppercase;letter-spacing:3px;font-family:Rubik,sans-serif}
+body[data-tema=cilim] #bar{background:repeating-linear-gradient(90deg,#b5121b 0 10px,#1a1412 10px 20px,#e0a526 20px 30px)}
+body[data-tema=cilim] .progress{border-radius:0;height:8px}
+body[data-tema=cilim] .banner{border-radius:0;border:6px solid #1a1412;box-shadow:10px 10px 0 #e0a526}
+body[data-tema=cilim] .lang{border-radius:0;border-color:#e0a526;color:#e0a526;background:transparent}
+body[data-tema=cilim] .lang:hover{background:#e0a526;color:#1a1412}
+body[data-tema=cilim] .prog-list{background:#f4e6cc;border-radius:0}
+body[data-tema=cilim] .grid tr.cur td{background:rgba(224,165,38,.25)}
+body[data-tema=cilim] .teme button{border-radius:0;border:3px solid #1a1412}
+body[data-tema=cilim] .dot{border-radius:0;transform:rotate(45deg);background:#b5121b;box-shadow:0 0 0 3px #e0a526}
+
+/* ── 5. Нови Београд: бетон, блокови, бруталзам ─────── */
+body[data-tema=beton]{--bg:#c9c8c3;--card:#e6e5e0;--ink:#111;--muted:#4c4c49;--accent:#111;--accent2:#111;--line:#111;--gold:#ffd400;
+  background:
+    linear-gradient(rgba(0,0,0,.05) 1px,transparent 1px) 0 0/100% 40px,
+    linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px) 0 0/40px 100%,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+    #c9c8c3;
+  font-family:"IBM Plex Mono",ui-monospace,monospace}
+body[data-tema=beton] .vez{height:14px;background:#ffd400;border-bottom:4px solid #111;opacity:1}
+body[data-tema=beton] header{text-align:left}
+body[data-tema=beton] .logo{justify-content:flex-start}
+body[data-tema=beton] .logo h1{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:52px;color:#111;text-transform:uppercase;letter-spacing:-2px;
+  background:#ffd400;padding:0 10px;box-shadow:6px 6px 0 #111}
+body[data-tema=beton] header p{font-family:"IBM Plex Mono",monospace;font-size:14px;color:#111;border-left:6px solid #111;padding-left:10px}
+body[data-tema=beton] h2,body[data-tema=beton] .title{font-family:"IBM Plex Mono",monospace;font-weight:700;text-transform:uppercase;letter-spacing:-.5px;color:#111}
+body[data-tema=beton] h3{color:#111;background:#ffd400;display:inline-block;padding:2px 8px}
+body[data-tema=beton] section{border-radius:0;border:3px solid #111;box-shadow:10px 10px 0 #111}
+body[data-tema=beton] .now{background:#d6d5cf;border-radius:0;border:2px dashed #111}
+body[data-tema=beton] .natasha img{border-radius:0;border:3px solid #111;box-shadow:10px 10px 0 #ffd400,10px 10px 0 3px #111;filter:grayscale(1) contrast(1.15)}
+body[data-tema=beton] .play{border-radius:0;background:#111;color:#ffd400;text-transform:uppercase;font-family:"IBM Plex Mono",monospace}
+body[data-tema=beton] .play:hover{background:#ffd400;color:#111;filter:none}
+body[data-tema=beton] #bar{background:#ffd400}
+body[data-tema=beton] .progress{border-radius:0;height:10px;border:2px solid #111;background:#e6e5e0}
+body[data-tema=beton] .banner{border-radius:0;border:3px solid #111;filter:grayscale(1) contrast(1.2);box-shadow:10px 10px 0 #111}
+body[data-tema=beton] .lang{border-radius:0;border:2px solid #111;color:#111;background:#ffd400;position:static;transform:none;margin-left:auto}
+body[data-tema=beton] .lang:hover{background:#111;color:#ffd400}
+body[data-tema=beton] .prog-list{background:#d6d5cf;border-radius:0}
+body[data-tema=beton] .grid tr.cur td{background:#ffd400}
+body[data-tema=beton] .prog-list li.cur{color:#111;background:#ffd400}
+body[data-tema=beton] .teme{justify-content:flex-start}
+body[data-tema=beton] .teme button{border-radius:0;border:2px solid #111}
+body[data-tema=beton] .teme button[aria-pressed=true]{background:#ffd400;box-shadow:4px 4px 0 #111}
+body[data-tema=beton] .dot{border-radius:0;background:#ffd400;box-shadow:0 0 0 3px #111}
+
+@media (max-width:760px){
+  body[data-tema=kafana] .logo h1{font-size:40px}
+  body[data-tema=beton] .logo h1{font-size:34px}
+  body[data-tema=cilim] .logo h1{font-size:28px;letter-spacing:3px}
+  body[data-tema=manastir] .logo h1{font-size:32px}
+  body[data-tema=manastir] section{border-radius:60px 60px 10px 10px}
+  .teme button{padding-right:10px;font-size:13px}
+  .teme button small{display:none}
+}
