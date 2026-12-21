@@ -66,6 +66,19 @@
   "fixed": [],
   "_note": "Лекције и приче на српском (catalog/podcasts.json, lang sr) ући ће саме у делове дана где podcasts > 0."
  },
+ "spots": {
+  "_note": "Луис, 2026-12-21: Наташин спот на сваких 10 минута, између нумера, одмах после :00, :10, :20, :30, :40 и :50. Нови спот: додати у items (смењују се редом). calmFrom: 2 — исти ред дању и ноћу.",
+  "everyMin": 10,
+  "calmFrom": 2,
+  "items": [
+   {
+    "id": "spot-natasha-1",
+    "music": "Наташа",
+    "duration": 18.7,
+    "src": "audio/spots/natasha-1.mp3"
+   }
+  ]
+ },
  "rules": {
   "songSeparationMin": 90,
   "maxPerDay": 4,
