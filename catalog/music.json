@@ -353,6 +353,19 @@
    "src": "audio/sr/izmedju-daha-i-vatre.mp3"
   },
   {
+   "id": "sr-drzi-se-jace",
+   "title": "Држи се јаче",
+   "artist": "Luis Fader",
+   "world": "tajni",
+   "worldTitle": "Тајни талас",
+   "disc": "Тајни талас",
+   "worldLang": "sr",
+   "voice": "song",
+   "mood": "*",
+   "duration": 213.03,
+   "src": "audio/sr/drzi-se-jace.mp3"
+  },
+  {
    "id": "misterio-1-01-otono-mendocino",
    "title": "Otoño mendocino",
    "world": "misterio",
