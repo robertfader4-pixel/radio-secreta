@@ -431,6 +431,19 @@
    "src": "audio/sr/visi-od-neba.mp3"
   },
   {
+   "id": "sr-igra-bez-duse",
+   "title": "Игра без душе",
+   "artist": "Luis Fader",
+   "world": "tajni",
+   "worldTitle": "Тајни талас",
+   "disc": "Тајни талас",
+   "worldLang": "sr",
+   "voice": "song",
+   "mood": "*",
+   "duration": 162.62,
+   "src": "audio/sr/igra-bez-duse.mp3"
+  },
+  {
    "id": "misterio-1-01-otono-mendocino",
    "title": "Otoño mendocino",
    "world": "misterio",
