@@ -353,4 +353,8 @@
   render();
   tick();
   setInterval(tick, 1000);
+
+  // Botón para pasar a Radio Maschera: si está sonando, la otra radio arranca sola (y al revés, con «#avvia»)
+  $("#promena")?.addEventListener("click", e => { e.currentTarget.hash = on ? "avvia" : ""; });
+  if (location.hash === "#avvia") { history.replaceState(null, "", location.pathname + location.search); toggle(true); }
 })();
