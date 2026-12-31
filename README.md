@@ -11,7 +11,7 @@ Radio privada de Luis para aprender idiomas escuchando. Primera estación: **ser
 - `audio/spots/` — spots. El de Natasha suena cada 10 minutos, entre tema y tema (`spots` en `stations/sr/station.json`).
 - `node tools/build-schedule.mjs sr` — regenera `stations/sr/schedule.json` y `schedule.md` (no editarlos a mano).
 
-Secreta: no está enlazada desde ninguna otra radio, `noindex` y `robots.txt` cerrado. Sin contador de oyentes.
+Secreta: solo está enlazada con [Radio Maschera](https://github.com/robertfader4-pixel/radiomaschera) (un botón en cada una para pasar a la otra), `noindex` y `robots.txt` cerrado. Sin contador de oyentes.
 
 ## Sumar el checo
 

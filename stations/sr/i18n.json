@@ -3,6 +3,7 @@
   "name": "Тајни талас · Ola secreta",
   "tagline": "Radio secreta: canciones en serbio y música de Luis Fader, día y noche. Conduce Natasha.",
   "strings": {
+   "switchRadio": "Cambiar de radio",
    "listen": "Escuchar",
    "pause": "Pausa",
    "live": "En vivo",
